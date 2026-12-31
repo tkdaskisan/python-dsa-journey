@@ -7,7 +7,7 @@
 
 words_with_whitespace = input('Enter the words with whitespace: ')
 
-list_of_words = [word.strip() for word in words_with_whitespace.split(" ")]
+list_of_words = words_with_whitespace.split()
 
 list_of_words_nonrepeat = []
 for word in list_of_words:
