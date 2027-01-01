@@ -5,14 +5,26 @@
 
 # Hints: In case of input data being supplied to the question, it should be assumed to be a console input.
 
+# my own way
 list_of_evendigit_num = []
-for num in range(1000,3001):
-    if num % 2 == 0:
-        flag = len(str(num))
-        for digit in str(num):
-            if int(digit) % 2 == 0:
-                flag -= 1
-            if flag == 0:
-                list_of_evendigit_num.append(num)
+# for num in range(1000,3001):
+#     if num % 2 == 0:
+#         flag = len(str(num))
+#         for digit in str(num):
+#             if int(digit) % 2 == 0:
+#                 flag -= 1
+#             if flag == 0:
+#                 list_of_evendigit_num.append(num)
+
+ 
+
+
+#learned way
+for num in range(1000,3001,2):
+    for digit in str(num):
+        if int(digit) % 2 != 0:
+            break
+    else:
+        list_of_evendigit_num.append(num)
 
 print(",".join([str(x) for x in list_of_evendigit_num]))
